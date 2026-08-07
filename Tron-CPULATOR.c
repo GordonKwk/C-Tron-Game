@@ -1,12 +1,6 @@
 #include <unistd.h>
 #include <stdio.h>
 
-// if using CPUlator, you should copy+paste contents of the file below instead of using #include
-/*******************************************************************************
- * This file provides address values that exist in the DE10-Lite Computer
- * This file also works for DE1-SoC, except change #define DE10LITE to 0
- ******************************************************************************/
-
 #ifndef __SYSTEM_INFO__
 #define __SYSTEM_INFO__
 
